@@ -1,1 +1,1 @@
-Welcome to the iaccdb wiki!
+This is a place for discussion outside of issues and pull requests, that anyone with a GitHub account can write into. The initial motivation for opening this up is this post about [data collection at contests](https://github.com/wbreeze/iaccdb/wiki/Data-Collection-at-Contests).
