@@ -9,4 +9,4 @@ Another improvement would be to collect the data at the judges line using smart 
 - it's a rewrite. the app(s) need development.
 - ten percent (four) or so of the contests occur in a place without internet, even WiFi.
 
-But why not start? By the time anything is ready, things can change. Here's a write-up of the current state of the art of [WiFi peer-to-peer]() networking. And there's always the current state of the art to fall back on, provided the fall-back is planned in advance. (It would be tough to switch mid-contest, or even any time after planes are flying. That's a *different* problem.)
+But [why not start](https://github.com/wbreeze/iaccdb/wiki/Contest-data-entry)? By the time anything is ready, things can change. Here's a write-up of the current state of the art of [WiFi peer-to-peer](https://github.com/wbreeze/iaccdb/wiki/WiFi-peer-to-peer) networking. And there's always the current state of the art to fall back on, provided the fall-back is planned in advance. (It would be tough to switch mid-contest, or even any time after planes are flying. That's a *different* problem.)
